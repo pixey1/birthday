@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday kirtika!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            color: baby pink;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 60px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 24px;
+        }
+
+        .balloon {
+            font-size: 50px;
+            animation: float 3s ease-in-out infinite;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px white; }
+            to { text-shadow: 0 0 30px pink; }
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: flower;
+            border-radius: 25px;
+            background: white;
+            color: #ff4d6d;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ffe5ec;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div>
+        <span class="balloon">🎈</span>
+        <span class="balloon">🎈</span>
+        <span class="balloon">🎈</span>
+    </div>
+
+    <h1>Happy Birthday, kritika! 🎂</h1>
+
+    <p>Wishing you a day filled with happiness, laughter, and lots of cake!</p>
+
+    <button onclick="u will be 11()">Click for a Surprise</button>
+
+    <p id="surprise"></p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("surprise").innerHTML =
+        "🎉 You are amazing! Have the best birthday ever! 🎉";
+}
+</script>
+
+</body>
+</html>
